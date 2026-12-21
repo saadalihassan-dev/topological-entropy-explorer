@@ -11,7 +11,7 @@ where $A$ is a 0–1 *transition matrix* built from a partition of the
 interval, and $\rho(A)$ is its spectral radius (largest eigenvalue
 magnitude). It is an exploratory companion to my coursework and
 research interests in one-dimensional dynamics, built entirely around
-textbook examples. A from-scratch walkthrough of the mathematics —
+textbook examples.
 
 ## What topological entropy measures, in plain terms
 
