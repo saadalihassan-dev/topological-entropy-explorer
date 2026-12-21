@@ -12,7 +12,6 @@ interval, and $\rho(A)$ is its spectral radius (largest eigenvalue
 magnitude). It is an exploratory companion to my coursework and
 research interests in one-dimensional dynamics, built entirely around
 textbook examples. A from-scratch walkthrough of the mathematics —
-written so I can defend every line — is in [LEARN.md](LEARN.md).
 
 ## What topological entropy measures, in plain terms
 
@@ -127,7 +126,6 @@ tests/
   test_entropy.py     analytic-value tests (tent log 2, r=4 log 2, ...)
 assets/
   logistic_entropy_sweep.png
-LEARN.md          the mathematics from scratch + interview Q&A
 ```
 
 ## Method notes and limitations
@@ -145,7 +143,6 @@ LEARN.md          the mathematics from scratch + interview Q&A
   (at most $2^n$ monotone pieces after $n$ iterates). The
   critical-preimage partition is adapted to the map, which is what
   makes the bounds valid. This failure mode is discussed in
-  LEARN.md.
 - **Power iteration** converges linearly at rate
   $|\lambda_2|/\rho$ and can stall on imprimitive matrices (another
   eigenvalue tying the Perron root in magnitude); the implementation
